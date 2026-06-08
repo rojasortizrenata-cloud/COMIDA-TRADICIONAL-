@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comida Tradicional Mexicana</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#fff8e7;
+}
+
+header{
+    background:#c0392b;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#f39c12;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+section{
+    padding:20px;
+}
+
+h2{
+    color:#c0392b;
+}
+
+.galeria{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+}
+
+.galeria img{
+    width:250px;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+    border:3px solid #f39c12;
+}
+
+.contacto{
+    background:#fef5e7;
+    padding:20px;
+    border-radius:10px;
+}
+
+footer{
+    background:#c0392b;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Comidas Tradicionales</h1>
+    <p>Sabores que unen generaciones</p>
+</header>
+
+<nav>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#ubicacion">Ubicación</a>
+</nav>
+
+<section id="galeria">
+    <h2>Galería</h2>
+    <div class="galeria">
+
+        <!-- Cambia las imágenes por las tuyas -->
+        <img src="D:\img\Machucada con costilla.jpeg" alt="Machucada con costilla">
+
+        <img src="D:\img\Pozole blanco.jpg" alt="Pozole blanco">
+
+        <img src="D:\img\Pozole de mole.jpg" alt="Pozole de mole">
+
+        <img src="D:\img\Caldo de pata y panza.jpeg" alt="caldo de pata y panza">
+
+    </div>
+</section>
+
+<section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+
+    <!-- Cambia el número -->
+    <p><strong>Teléfono:</strong> +52 953 196 76 54</p>
+
+    <!-- Cambia la dirección -->
+    <p><strong>Dirección:</strong> Tlaxiaco Oaxaca , Llano Yosevee km 60</p>
+</section>
+
+<section id="ubicacion">
+    <h2>Ubicación GPS</h2>
+
+    <!-- Sustituye las coordenadas por las tuyas -->
+    <iframe 
+          width="100%"
+        height="350"
+        src="https:// maps . google . com/maps?q=17. 2432916,-97 . 6934519&z=15&output=embad">
+        style="border:0;"
+        allowfullscreen>
+    </iframe>
+</section>
+
+<footer>
+    <p>© 2026 Comidas Tradicionales</p>
+</footer>
+
+</body>
+</html>
